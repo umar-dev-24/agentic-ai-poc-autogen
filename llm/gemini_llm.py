@@ -1,7 +1,6 @@
 # gemini_llm.py
 # import requests
 
-# API_KEY = "AIzaSyBeGSgimqzyb5je9P8L97EfkVVhSeav3eU"  # ✅ Replace this with env var in production
 # ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent"
 # HEADERS = {"Content-Type": "application/json"}
 
