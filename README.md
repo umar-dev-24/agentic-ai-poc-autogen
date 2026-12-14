@@ -2,4 +2,4 @@
 
 
 
-firework key : fw_3ZmuusKrpQj6ASfLdDV2GS8T
+firework key : key
